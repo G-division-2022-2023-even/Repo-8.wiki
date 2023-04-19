@@ -12,10 +12,16 @@
 |7|Relay Controller|It works on the principle of electromagnetism.|https://robocraze.com/blogs/post/what-is-relay-working-applications-types#:~:text=It%20works%20on%20the%20principle,to%20open%20or%20close%20connections.|
 
 
-## These are some of the automated construction topics:
+## These are some of the automated construction topics in Lifting process:
 [1)Automatic elevator to carry loads](https://www.researchgate.net/publication/362191715_Design_and_Implementation_of_a_Prototype_of_Elevator_Control_System_Experimental_Work )
 
 [2)Automated Fork lifts](https://www.ijirmf.com/wp-content/uploads/IJIRMF201908009.pdf)
+
+[3)Automatic Stacking Crane](https://www.researchgate.net/publication/318193698_Automatic_Stacking_Crane_Prototype_using_Microcontroller_Arduino_Mega_2560)
+
+[4)Automated material lifting and placement system](https://www.irjet.net/archives/V8/i8/IRJET-V8I8344.pdf)
+
+
 
 
 
