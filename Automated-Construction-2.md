@@ -11,19 +11,11 @@
 |6|Jumper wires|It is an electric wire that connects remote electric circuits used for printed circuit boards.|https://www.showa-seisen.co.jp/english/jumper-wire/#:~:text=A%20jumper%20wire%20is%20an,jump)%20to%20the%20electric%20circuit.|
 |7|Relay Controller|It works on the principle of electromagnetism.|https://robocraze.com/blogs/post/what-is-relay-working-applications-types#:~:text=It%20works%20on%20the%20principle,to%20open%20or%20close%20connections.|
 
+
 ## These are some of the automated construction topics:
-[1)Robotic Bricklaying](https://www.researchgate.net/publication/338899490_Bricklaying_robot_moving_algorithms_at_a_construction_site)
+[1)Automatic elevator to carry loads](https://www.researchgate.net/publication/362191715_Design_and_Implementation_of_a_Prototype_of_Elevator_Control_System_Experimental_Work )
+
+[2)Automated Fork lifts](https://www.ijirmf.com/wp-content/uploads/IJIRMF201908009.pdf)
 
 
-[2)3D Printing for Construction](https://www.researchgate.net/publication/331087849_Robotic_3D-Printing_for_Building_and_Construction)
-
-
-[3)Automated concrete mixing and pouring](https://www.researchgate.net/publication/366421814_Application_and_Development_of_Autonomous_Robots_in_Concrete_Construction_Challenges_and_Opportunities)
-
-[4)Automatic Railway gate](https://thestempedia.com/project/diy-automatic-railway-crossing/)
-
-
-[5)Automated belt conveyor](https://www.instructables.com/MODULAR-PORTABLE-CONVEYOR-BELT-SPEED-CONTROL-BY-AR/)
-
-[6)Automated River Bridge](https://ijirt.org/master/publishedpaper/IJIRT154658_PAPER.pdf)
 
