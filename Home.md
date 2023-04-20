@@ -7,4 +7,4 @@ Welcome to the Repo-8 wiki!
 | 03 | 732 | 01FE22BEC082 | Adarsh Dadamode. |
 | 04 | 762 | 01FE22BEI036 | Nisha Hampiholi. |
 | 05 | 763 | 01FE22BEI037 | Dhruv Jain.|
-| 06 |  |  | Shrishail Kittur |
+| 06 |  |01FE18BME501  | Shrishail Kittur |
