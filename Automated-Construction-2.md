@@ -11,10 +11,12 @@
 |6|Jumper wires|Electrical|It is an electric wire that connects remote electric circuits used for printed circuit boards.|https://www.showa-seisen.co.jp/english/jumper-wire/#:~:text=A%20jumper%20wire%20is%20an,jump)%20to%20the%20electric%20circuit.|
 |7|Relay Controller|Electrical|It works on the principle of electromagnetism.|https://robocraze.com/blogs/post/what-is-relay-working-applications-types#:~:text=It%20works%20on%20the%20principle,to%20open%20or%20close%20connections.|
 |8|Chassis|Mechanical|It allows the robot to be mobile by using wheels,tank threads.It Supports or bears the load of the machine body. Provide the space and mounting location for various aggregates of machine. |https://kb.vex.com/hc/en-us/articles/360035953131-Designing-a-V5-Chassis#:~:text=The%20chassis%20is%20the%20structural,to%20as%20the%20robot's%20frame|
+|9|Pulleys and cables|Mechanical|Pulleys are probably most commonly used for lifting heavy loads and transmitting power across axes. Elevators, cranes, and boats all use pulleys because a pulley changes the direction of the applied force on the belt.|https://www.instructables.com/Basic-Pulley-Mechanisms/|
 
 
 ## These are some of the automated construction topics in Lifting process:
 [1)Automatic elevator to carry loads](https://www.researchgate.net/publication/362191715_Design_and_Implementation_of_a_Prototype_of_Elevator_Control_System_Experimental_Work )
+
 
 [2)Automated Fork lifts](https://www.ijirmf.com/wp-content/uploads/IJIRMF201908009.pdf)
 
