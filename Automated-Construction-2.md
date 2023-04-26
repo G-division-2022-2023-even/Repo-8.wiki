@@ -1,3 +1,6 @@
+# Automated construction in lifting process.
+![Lifting crane](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ehstoday.com%2Fsafety-technology%2Farticle%2F21920298%2Fhow-warehouse-robotics-reduce-worker-injuries&psig=AOvVaw1q5g7Tvhll8TAIKv1fgAXB&ust=1682572949269000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCMD6permxv4CFQAAAAAdAAAAABAE)
+
 # Automated construction system uses:
 
 
